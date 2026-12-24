@@ -1,0 +1,20 @@
+# never commit firmware images or anything carrying device identity / secrets
+*.bin
+*.img
+fw_dump/
+*nvshow*
+*sys_config*
+*export*
+
+# serial scrollback / tftp logs (can contain IMEI, credentials)
+serial/
+*.log
+*.tftplog
+cmd.in
+control
+status
+
+# os cruft
+Thumbs.db
+desktop.ini
+.DS_Store
